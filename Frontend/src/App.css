@@ -1,0 +1,68 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.login {
+  width: 320px;
+  padding: 30px;
+  border-radius: 20px;
+  border: 1px solid white;
+  text-align: left;
+}
+
+.login-title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.7rem;
+}
+
+.login label {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 10px;
+  display: block;
+
+}
+
+.login input {
+  width: 90%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.login button {
+  width: 100%;
+  padding: 10px;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.login button:hover {
+  background: #3577c4;
+}
+
+.login p {
+  margin-top: 15px;
+  font-size: 1.2rem;
+}
+
+.login a {
+  color: #4a90e2;
+  text-decoration: none;
+  margin-left: 5px;
+}
+
+.login a:hover{
+  opacity: 0.8;
+}
